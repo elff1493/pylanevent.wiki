@@ -1,11 +1,20 @@
-mainpage draft
+# mainpage draft
 
-Event
+## [Server](Server)
+a class for multiple clients to connect to, can send data to a specific client or all
 
-Connection
+## [Client](Client)
+connects to a sever and sends and receives data to the sever
 
-Structure
+## [Event](Event)
+the object returned by the event loop
 
-Client
+## [Connection](Connection)
+an object the sever uses to manage multiple connections, you do not need to directly create this 
 
-Server
+## [Structure](Structure)
+a class to define how the sever and client communicate
+
+
+
+
