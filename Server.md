@@ -15,7 +15,7 @@ closes the sever and kicks all current connected [Client](Client)s
 send data to the all connected [Client](Client)s , where 'type' is a [Structure](Structure) defining the protocol and 'krags' is the data to be sent.
 
 ## Server.send_to(type, to, **krags)
-send data only to 'to', where 'type' is a [Structure](Structure) defining the protocol and 'krags' is the data to be sent.
+send data only to 'to', where 'type' is a [Structure](Structure) defining the protocol, 'krags' is the data to be sent and to is a conn object that is attached to a client 
 
 e.g. send(move, player1, x=10, y=10)
 
