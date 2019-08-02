@@ -13,3 +13,12 @@ disconnect from the current sever
 send data to the server, where type is a [Structure](Structure) defining the protocol and krags is the data.
 eg send(move, x=10, y=10)
 
+## Client.events()
+a generator that returns the received data as a [Event](Event)
+
+## Client.add_event(event)
+artificially adds an [Event](Event) to the clients current event queue, where event is an [Event](Event)
+
+
+
+
