@@ -4,7 +4,7 @@
 create the object, the arguments are [Structure](Structure) objects defining the protocols 
 
 ## Client.start()
-attempt to connect to a sever, returns `true` if connection was successful
+attempt to connect to a sever, returns `True` if connection was successful
   
 ## Client.stop()
 disconnect from the current sever 
